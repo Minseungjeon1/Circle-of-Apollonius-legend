@@ -1,0 +1,6 @@
+{
+  "name": "PROJECT APOLLONIUS: 미사일 요격전",
+  "description": "아폴로니우스의 원(BP : AP = 2 : 1)을 활용한 인터랙티브 사이버펑크 전술 레이더 미사일 요격 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
